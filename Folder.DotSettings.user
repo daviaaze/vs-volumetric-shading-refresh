@@ -1,0 +1,7 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/Environment/AssemblyExplorer/XmlDocument/@EntryValue">&lt;AssemblyExplorer&gt;
+  &lt;Assembly Path="/home/daviaaze/Projects/pessoal/vintagestory/vs-volumetric-shading-refresh/bin/Debug/net8.0/VintagestoryAPI.dll" /&gt;
+&lt;/AssemblyExplorer&gt;</s:String>
+	<s:Boolean x:Key="/Default/UnloadedProject/UnloadedProjects/=942630ea_002D84c2_002D8650_002D7b24_002D8d43a7d0e846_0023CakeBuild/@EntryIndexedValue">True</s:Boolean>
+	
+	</wpf:ResourceDictionary>

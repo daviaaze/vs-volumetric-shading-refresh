@@ -1,0 +1,12 @@
+{
+  "type": "code",
+  "modid": "vsshaders",
+  "name": "VS Shaders Core",
+  "description": "Clean, modular shader framework for Vintage Story using domain-driven design",
+  "authors": ["VSShaders Team"],
+  "version": "1.0.0",
+  "dependency": {
+    "game": "1.21.1"
+  },
+  "side": "Client"
+}
